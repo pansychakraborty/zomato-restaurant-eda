@@ -7,74 +7,196 @@
   <style>
     :root {
       --red: #e23744;
+      --red-dark: #ba1f2b;
       --ink: #202124;
       --muted: #6b7280;
-      --line: #deded8;
-      --band: #f7f7f5;
+      --line: #eaded8;
+      --paper: #fffaf7;
+      --cream: #fff3ec;
+      --mint: #e9f7f3;
+      --gold: #fff4d6;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: Inter, Segoe UI, Arial, sans-serif;
       color: var(--ink);
-      background: white;
+      background: var(--paper);
     }
-    header {
-      background: #151515;
-      color: white;
-      padding: 28px 0 30px;
-      border-bottom: 6px solid var(--red);
+    .topbar {
+      background: #ffffff;
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 5;
+    }
+    .topbar-inner {
+      width: min(1200px, calc(100% - 32px));
+      min-height: 62px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 850;
+      color: var(--red);
+      font-size: 20px;
+    }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--red);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+    }
+    .nav-note {
+      color: var(--muted);
+      font-size: 13px;
     }
     .wrap {
-      width: min(1180px, calc(100% - 32px));
+      width: min(1200px, calc(100% - 32px));
       margin: 0 auto;
     }
+    .hero {
+      padding: 30px 0 22px;
+      background:
+        linear-gradient(135deg, #fff7f2 0%, #ffffff 52%, #fff0f1 100%);
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) minmax(360px, 1.08fr);
+      gap: 28px;
+      align-items: center;
+    }
     h1 {
-      margin: 0 0 8px;
-      font-size: clamp(28px, 4vw, 46px);
+      margin: 0 0 14px;
+      font-size: clamp(34px, 5vw, 58px);
       line-height: 1.05;
       letter-spacing: 0;
     }
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--red);
+      font-size: 13px;
+      font-weight: 850;
+      text-transform: uppercase;
+    }
     .subhead {
       margin: 0;
-      max-width: 850px;
-      color: #d7d7d2;
+      color: #4b5563;
       line-height: 1.55;
       font-size: 16px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      border-radius: 999px;
+      padding: 0 14px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      color: #4b5563;
+      font-size: 13px;
+      font-weight: 700;
     }
     .hero-image {
       width: 100%;
       display: block;
-      margin-top: 22px;
       border-radius: 8px;
-      border: 1px solid rgba(255,255,255,0.14);
+      border: 1px solid var(--line);
+      box-shadow: 0 18px 46px rgba(226, 55, 68, 0.12);
+      background: #ffffff;
     }
-    main { padding: 28px 0 46px; }
-    .kpis {
+    main { padding: 26px 0 46px; }
+    .dashboard-shell {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 12px;
-      margin-bottom: 24px;
+      grid-template-columns: 280px minmax(0, 1fr);
+      gap: 20px;
+      align-items: start;
     }
-    .kpi {
+    .insight-rail {
+      display: grid;
+      gap: 12px;
+      position: sticky;
+      top: 82px;
+    }
+    .metric {
       border: 1px solid var(--line);
       border-radius: 8px;
-      padding: 16px;
-      background: var(--band);
-      min-height: 104px;
+      padding: 15px;
+      background: #ffffff;
     }
-    .kpi .value {
+    .metric.red { background: #fff0f1; }
+    .metric.mint { background: var(--mint); }
+    .metric.gold { background: var(--gold); }
+    .metric .value {
       display: block;
-      font-size: 28px;
+      font-size: 30px;
       font-weight: 850;
-      margin-bottom: 7px;
+      color: var(--ink);
+      margin-bottom: 6px;
     }
-    .kpi .label {
+    .metric .label {
       color: var(--muted);
       font-size: 13px;
       line-height: 1.35;
     }
-    .grid {
+    .section-title {
+      margin: 4px 0 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .section-title h2 {
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: 0;
+    }
+    .section-title span {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .service-strip {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .service-card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px;
+      background: #ffffff;
+      min-height: 128px;
+    }
+    .service-card strong {
+      display: block;
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+    .service-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+    .chart-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 18px;
@@ -87,6 +209,9 @@
       background: white;
     }
     figure.wide { grid-column: 1 / -1; }
+    figure img {
+      border-top: 4px solid #fff3ec;
+    }
     img {
       width: 100%;
       display: block;
@@ -99,34 +224,73 @@
       line-height: 1.45;
     }
     @media (max-width: 820px) {
-      .kpis, .grid { grid-template-columns: 1fr; }
+      .topbar-inner { align-items: flex-start; flex-direction: column; padding: 14px 0; }
+      .hero-layout, .dashboard-shell, .service-strip, .chart-grid { grid-template-columns: 1fr; }
+      .insight-rail { position: static; }
       figure.wide { grid-column: auto; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <h1>Zomato Restaurant EDA</h1>
-      <p class="subhead">A portfolio-ready exploratory analysis of a public Zomato restaurant sample, focused on ratings, votes, cost for two, online ordering, table booking, and restaurant type trends.</p>
-      <img class="hero-image" src="../assets/images/zomato_eda_banner.png" alt="Zomato Restaurant EDA project banner">
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="brand"><span class="brand-mark">Z</span><span>Restaurant Insights</span></div>
+      <div class="nav-note">Ratings | Cost | Service Availability | Restaurant Type</div>
+    </div>
+  </div>
+  <header class="hero">
+    <div class="wrap hero-layout">
+      <div>
+        <p class="eyebrow">Food-tech EDA dashboard</p>
+        <h1>Zomato Restaurant EDA</h1>
+        <p class="subhead">A portfolio-ready analysis of a public Zomato restaurant sample, focused on customer ratings, votes, price positioning, online order gaps, and table booking opportunities.</p>
+        <div class="hero-actions">
+          <span class="pill">148 restaurants</span>
+          <span class="pill">Rs. 400.0 median cost</span>
+          <span class="pill">90 offline-only listings</span>
+        </div>
+      </div>
+      <img class="hero-image" src="../assets/images/zomato_eda_banner.png" alt="Zomato Restaurant EDA themed banner">
     </div>
   </header>
   <main class="wrap">
-    <section class="kpis" aria-label="Key metrics">
-      <div class="kpi"><span class="value">148</span><span class="label">restaurants analyzed</span></div>
-      <div class="kpi"><span class="value">3.63</span><span class="label">average rating out of 5</span></div>
-      <div class="kpi"><span class="value">Rs. 400.0</span><span class="label">median cost for two</span></div>
-      <div class="kpi"><span class="value">90</span><span class="label">without online ordering</span></div>
-    </section>
-    <section class="grid" aria-label="EDA charts">
-      <figure><img src="../outputs/figures/service_availability.svg" alt="Service availability chart"></figure>
-      <figure><img src="../outputs/figures/restaurant_type_distribution.svg" alt="Restaurant type distribution"></figure>
-      <figure><img src="../outputs/figures/rating_band_distribution.svg" alt="Rating band distribution"></figure>
-      <figure><img src="../outputs/figures/price_distribution.svg" alt="Price distribution"></figure>
-      <figure class="wide"><img src="../outputs/figures/rating_vs_cost.svg" alt="Rating versus cost for two scatter plot"></figure>
-      <figure class="wide"><img src="../outputs/figures/top_rated_restaurants.svg" alt="Top rated restaurants by vote support"></figure>
-    </section>
+    <div class="dashboard-shell">
+      <aside class="insight-rail" aria-label="Key metrics">
+        <div class="metric red"><span class="value">148</span><span class="label">restaurants analyzed</span></div>
+        <div class="metric"><span class="value">3.63</span><span class="label">average rating out of 5</span></div>
+        <div class="metric gold"><span class="value">Rs. 400.0</span><span class="label">median cost for two</span></div>
+        <div class="metric mint"><span class="value">140</span><span class="label">without table booking</span></div>
+        <div class="metric"><span class="value">Onesta</span><span class="label">highest rated restaurant</span></div>
+      </aside>
+      <section aria-label="Zomato EDA dashboard charts">
+        <div class="section-title">
+          <h2>Service Gaps</h2>
+          <span>Operational opportunities for restaurants</span>
+        </div>
+        <div class="service-strip">
+          <div class="service-card">
+            <strong>90 restaurants</strong>
+            <p>do not offer online ordering, creating a visibility and convenience gap for customers.</p>
+          </div>
+          <div class="service-card">
+            <strong>140 restaurants</strong>
+            <p>do not provide table booking, leaving room for dine-in differentiation.</p>
+          </div>
+        </div>
+        <div class="section-title">
+          <h2>Restaurant Analytics</h2>
+          <span>Category, price, rating, and vote behavior</span>
+        </div>
+        <div class="chart-grid">
+          <figure><img src="../outputs/figures/service_availability.svg" alt="Service availability chart"></figure>
+          <figure><img src="../outputs/figures/restaurant_type_distribution.svg" alt="Restaurant type distribution"></figure>
+          <figure><img src="../outputs/figures/rating_band_distribution.svg" alt="Rating band distribution"></figure>
+          <figure><img src="../outputs/figures/price_distribution.svg" alt="Price distribution"></figure>
+          <figure class="wide"><img src="../outputs/figures/rating_vs_cost.svg" alt="Rating versus cost for two scatter plot"></figure>
+          <figure class="wide"><img src="../outputs/figures/top_rated_restaurants.svg" alt="Top rated restaurants by vote support"></figure>
+        </div>
+      </section>
+    </div>
     <p class="note">Dataset source: public Zomato restaurant sample used for educational EDA practice. This project is educational and is not affiliated with Zomato.</p>
   </main>
 </body>
