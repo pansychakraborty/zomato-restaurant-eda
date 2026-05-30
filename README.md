@@ -33,30 +33,7 @@ The dataset contains **148 entries** and **7 raw features**:
 | `approx_cost(for two people)` | Approximate cost for two people |
 | `listed_in(type)` | Restaurant type/category |
 
-Source: public Zomato restaurant sample from GitHub, matching the common `Zomato-data-.csv` EDA dataset used in beginner analytics projects.
-
-## Project Structure
-
-```text
-Zomato Restaurant EDA/
-  README.md
-  requirements.txt
-  data/
-    raw/Zomato-data.csv
-    processed/zomato_restaurants_cleaned.csv
-  assets/images/
-    zomato_eda_banner.png
-    linkedin_project_image.png
-  dashboard/index.html
-  docs/
-    data_dictionary.md
-    executive_summary.md
-  notebooks/Zomato_EDA.ipynb
-  outputs/
-    figures/*.svg
-    tables/*.csv
-  src/run_eda.py
-```
+Source: public Zomato restaurant sample from GitHub.
 
 ## Steps and Workflow
 
@@ -97,21 +74,6 @@ The project generates:
 - The median cost for two people is **Rs. 400**.
 - Most restaurants fall in the mid-range price segment.
 
-## Recommendations
-
-For customers:
-
-- Choose restaurants with both high ratings and strong vote counts.
-- Use cost bands to shortlist restaurants based on budget.
-- Prefer restaurants with consistent ratings instead of relying only on one high score.
-
-For restaurants:
-
-- Enable online ordering to improve visibility and customer access.
-- Encourage more reviews and ratings to improve trust.
-- Use table booking as a differentiator for dine-in restaurants.
-- Track high-performing categories like Dining and Cafes for expansion.
-
 ## How to Run
 
 This pipeline runs with standard Python only.
@@ -144,14 +106,3 @@ Open `notebooks/Zomato_EDA.ipynb`.
 
 Open `dashboard/index.html` in a browser to view the static dashboard.
 
-## Skills Demonstrated
-
-- Python
-- Data cleaning
-- Exploratory Data Analysis
-- Feature engineering
-- Data visualization
-- KPI analysis
-- Dashboarding
-- Business storytelling
-- Git and GitHub
