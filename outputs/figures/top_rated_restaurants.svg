@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="456" viewBox="0 0 900 456" role="img" aria-label="Top rated restaurants by vote support">
+<style>
+text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#202124;letter-spacing:0}
+.title{font-size:21px;font-weight:800}
+.subtitle{font-size:12px;fill:#6b7280}
+.label{font-size:12px}
+.small{font-size:11px;fill:#6b7280}
+.value{font-size:12px;font-weight:750}
+</style>
+<rect width="900" height="456" fill="#ffffff"/>
+<text x="28" y="32" class="title">Top rated restaurants by vote support</text>
+<text x="28" y="53" class="subtitle">Sorted by rating first, then vote count.</text>
+<text x="28" y="100" class="label">Onesta</text>
+<rect x="210" y="82" width="570" height="22" rx="4" fill="#eeeeea"/>
+<rect x="210" y="82" width="298.3" height="22" rx="4" fill="#3867d6"/>
+<text x="518.3" y="98" class="value">2,556</text>
+<text x="28" y="142" class="label">Onesta</text>
+<rect x="210" y="124" width="570" height="22" rx="4" fill="#eeeeea"/>
+<rect x="210" y="124" width="298.3" height="22" rx="4" fill="#3867d6"/>
+<text x="518.3" y="140" class="value">2,556</text>
+<text x="28" y="184" class="label">Empire Restaurant</text>
+<rect x="210" y="166" width="570" height="22" rx="4" fill="#eeeeea"/>
+<rect x="210" y="166" width="570.0" height="22" rx="4" fill="#3867d6"/>
+<text x="790.0" y="182" class="value">4,884</text>
+<text x="28" y="226" class="label">Meghana Foods</text>
+<rect x="210" y="208" width="570" height="22" rx="4" fill="#eeeeea"/>
+<rect x="210" y="208" width="513.6" height="22" rx="4" fill="#3867d6"/>
+<text x="733.6" y="224" class="value">4,401</text>
+<text x="28" y="268" class="label">Corner House Ice Cream</text>
+<rect x="210" y="250" width="570" height="22" rx="4" fill="#eeeeea"/>
+<rect x="210" y="250" width="40.3" height="22" rx="4" fill="#3867d6"/>
+<text x="260.3" y="266" class="value">345</text>
+<text x="28" y="310" class="label">Szechuan Dragon</text>
+<rect x="210" y="292" width="570" height="22" rx="4" fill="#eeeeea"/>
+<rect x="210" y="292" width="192.2" height="22" rx="4" fill="#3867d6"/>
+<text x="412.2" y="308" class="value">1,647</text>
+<text x="28" y="352" class="label">Smacznego</text>
+<rect x="210" y="334" width="570" height="22" rx="4" fill="#eeeeea"/>
+<rect x="210" y="334" width="58.8" height="22" rx="4" fill="#3867d6"/>
+<text x="278.8" y="350" class="value">504</text>
+<text x="28" y="394" class="label">Faasos</text>
+<rect x="210" y="376" width="570" height="22" rx="4" fill="#eeeeea"/>
+<rect x="210" y="376" width="48.4" height="22" rx="4" fill="#3867d6"/>
+<text x="268.4" y="392" class="value">415</text>
+</svg>

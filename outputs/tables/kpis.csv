@@ -1,0 +1,19 @@
+metric,value
+total_restaurants,148
+average_rating,3.63
+median_rating,3.7
+average_cost_for_two,418.24
+median_cost_for_two,400.0
+total_votes,39192
+restaurants_with_online_order,58
+restaurants_without_online_order,90
+restaurants_with_table_booking,8
+restaurants_without_table_booking,140
+highest_rated_restaurant,Onesta
+highest_rating,4.6
+lowest_rated_restaurant,Nandhini Deluxe
+lowest_rating,2.6
+most_voted_restaurant,Empire Restaurant
+most_votes,4884
+most_common_restaurant_type,Dining
+most_common_cost_band,Mid Range

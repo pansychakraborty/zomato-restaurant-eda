@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="288" viewBox="0 0 900 288" role="img" aria-label="Rating band distribution">
+<style>
+text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#202124;letter-spacing:0}
+.title{font-size:21px;font-weight:800}
+.subtitle{font-size:12px;fill:#6b7280}
+.label{font-size:12px}
+.small{font-size:11px;fill:#6b7280}
+.value{font-size:12px;font-weight:750}
+</style>
+<rect width="900" height="288" fill="#ffffff"/>
+<text x="28" y="32" class="title">Rating band distribution</text>
+<text x="28" y="53" class="subtitle">Most restaurants sit in average to good satisfaction bands.</text>
+<text x="28" y="100" class="label">Average</text>
+<rect x="210" y="82" width="570" height="22" rx="4" fill="#eeeeea"/>
+<rect x="210" y="82" width="570.0" height="22" rx="4" fill="#008b8b"/>
+<text x="790.0" y="98" class="value">58</text>
+<text x="28" y="142" class="label">Good</text>
+<rect x="210" y="124" width="570" height="22" rx="4" fill="#eeeeea"/>
+<rect x="210" y="124" width="501.2" height="22" rx="4" fill="#008b8b"/>
+<text x="721.2" y="140" class="value">51</text>
+<text x="28" y="184" class="label">Needs Improvement</text>
+<rect x="210" y="166" width="570" height="22" rx="4" fill="#eeeeea"/>
+<rect x="210" y="166" width="255.5" height="22" rx="4" fill="#008b8b"/>
+<text x="475.5" y="182" class="value">26</text>
+<text x="28" y="226" class="label">Excellent</text>
+<rect x="210" y="208" width="570" height="22" rx="4" fill="#eeeeea"/>
+<rect x="210" y="208" width="127.8" height="22" rx="4" fill="#008b8b"/>
+<text x="347.8" y="224" class="value">13</text>
+</svg>

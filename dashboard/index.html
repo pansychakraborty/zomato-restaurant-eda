@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zomato Restaurant EDA Dashboard</title>
+  <style>
+    :root {
+      --red: #e23744;
+      --ink: #202124;
+      --muted: #6b7280;
+      --line: #deded8;
+      --band: #f7f7f5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, Segoe UI, Arial, sans-serif;
+      color: var(--ink);
+      background: white;
+    }
+    header {
+      background: #151515;
+      color: white;
+      padding: 28px 0 30px;
+      border-bottom: 6px solid var(--red);
+    }
+    .wrap {
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(28px, 4vw, 46px);
+      line-height: 1.05;
+      letter-spacing: 0;
+    }
+    .subhead {
+      margin: 0;
+      max-width: 850px;
+      color: #d7d7d2;
+      line-height: 1.55;
+      font-size: 16px;
+    }
+    .hero-image {
+      width: 100%;
+      display: block;
+      margin-top: 22px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.14);
+    }
+    main { padding: 28px 0 46px; }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .kpi {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 16px;
+      background: var(--band);
+      min-height: 104px;
+    }
+    .kpi .value {
+      display: block;
+      font-size: 28px;
+      font-weight: 850;
+      margin-bottom: 7px;
+    }
+    .kpi .label {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.35;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    figure {
+      margin: 0;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      background: white;
+    }
+    figure.wide { grid-column: 1 / -1; }
+    img {
+      width: 100%;
+      display: block;
+      height: auto;
+    }
+    .note {
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+    @media (max-width: 820px) {
+      .kpis, .grid { grid-template-columns: 1fr; }
+      figure.wide { grid-column: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Zomato Restaurant EDA</h1>
+      <p class="subhead">A portfolio-ready exploratory analysis of a public Zomato restaurant sample, focused on ratings, votes, cost for two, online ordering, table booking, and restaurant type trends.</p>
+      <img class="hero-image" src="../assets/images/zomato_eda_banner.png" alt="Zomato Restaurant EDA project banner">
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="kpis" aria-label="Key metrics">
+      <div class="kpi"><span class="value">148</span><span class="label">restaurants analyzed</span></div>
+      <div class="kpi"><span class="value">3.63</span><span class="label">average rating out of 5</span></div>
+      <div class="kpi"><span class="value">Rs. 400.0</span><span class="label">median cost for two</span></div>
+      <div class="kpi"><span class="value">90</span><span class="label">without online ordering</span></div>
+    </section>
+    <section class="grid" aria-label="EDA charts">
+      <figure><img src="../outputs/figures/service_availability.svg" alt="Service availability chart"></figure>
+      <figure><img src="../outputs/figures/restaurant_type_distribution.svg" alt="Restaurant type distribution"></figure>
+      <figure><img src="../outputs/figures/rating_band_distribution.svg" alt="Rating band distribution"></figure>
+      <figure><img src="../outputs/figures/price_distribution.svg" alt="Price distribution"></figure>
+      <figure class="wide"><img src="../outputs/figures/rating_vs_cost.svg" alt="Rating versus cost for two scatter plot"></figure>
+      <figure class="wide"><img src="../outputs/figures/top_rated_restaurants.svg" alt="Top rated restaurants by vote support"></figure>
+    </section>
+    <p class="note">Dataset source: public Zomato restaurant sample used for educational EDA practice. This project is educational and is not affiliated with Zomato.</p>
+  </main>
+</body>
+</html>

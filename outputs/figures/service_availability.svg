@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="360" viewBox="0 0 780 360" role="img" aria-label="Service availability">
+<style>
+text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#202124;letter-spacing:0}
+.title{font-size:21px;font-weight:800}
+.subtitle{font-size:12px;fill:#6b7280}
+.label{font-size:12px}
+.small{font-size:11px;fill:#6b7280}
+.value{font-size:12px;font-weight:750}
+</style>
+<rect width="780" height="360" fill="#ffffff"/>
+<text x="28" y="32" class="title">Service availability</text>
+<text x="28" y="53" class="subtitle">Online ordering is more common than table booking in this sample.</text>
+<text x="180" y="300" class="label" text-anchor="middle">Online Order</text>
+<rect x="110" y="185.5" width="58" height="74.5" rx="5" fill="#2f9e44"/>
+<text x="139" y="175.5" class="value" text-anchor="middle">58</text>
+<text x="139" y="282" class="small" text-anchor="middle">Yes</text>
+<rect x="200" y="144.5" width="58" height="115.5" rx="5" fill="#e23744"/>
+<text x="229" y="134.5" class="value" text-anchor="middle">90</text>
+<text x="229" y="282" class="small" text-anchor="middle">No</text>
+<text x="495" y="300" class="label" text-anchor="middle">Table Booking</text>
+<rect x="425" y="249.7" width="58" height="10.3" rx="5" fill="#2f9e44"/>
+<text x="454" y="239.7" class="value" text-anchor="middle">8</text>
+<text x="454" y="282" class="small" text-anchor="middle">Yes</text>
+<rect x="515" y="80.3" width="58" height="179.7" rx="5" fill="#e23744"/>
+<text x="544" y="70.3" class="value" text-anchor="middle">140</text>
+<text x="544" y="282" class="small" text-anchor="middle">No</text>
+</svg>

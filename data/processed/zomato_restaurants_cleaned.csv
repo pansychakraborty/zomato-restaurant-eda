@@ -1,0 +1,149 @@
+name,online_order,book_table,rate,votes,approx_cost_for_two,listed_in_type,rating_band,cost_band,highly_voted,engagement_score
+Jalsa,Yes,Yes,4.1,775,800,Buffet,Good,Premium,Yes,27.28
+Spice Elephant,Yes,No,4.1,787,800,Buffet,Good,Premium,Yes,27.34
+San Churro Cafe,Yes,No,3.8,918,800,Buffet,Good,Premium,Yes,25.93
+Addhuri Udupi Bhojana,No,No,3.7,88,300,Buffet,Average,Mid Range,No,16.61
+Grand Village,No,No,3.8,166,600,Buffet,Good,Mid Range,No,19.45
+Timepass Dinner,Yes,No,3.8,286,600,Buffet,Good,Mid Range,No,21.51
+Rosewood International Hotel - Bar & Restaurant,No,No,3.6,8,800,Buffet,Average,Premium,No,7.91
+Onesta,Yes,Yes,4.6,2556,600,Cafes,Excellent,Mid Range,Yes,36.09
+Penthouse Cafe,Yes,No,4.0,324,700,Other,Good,Premium,Yes,23.14
+Smacznego,Yes,No,4.2,504,550,Cafes,Excellent,Mid Range,Yes,26.14
+Village Café,Yes,No,4.1,402,500,Cafes,Good,Mid Range,Yes,24.6
+Cafe Shuffle,Yes,Yes,4.2,150,600,Cafes,Excellent,Mid Range,No,21.07
+The Coffee Shack,Yes,Yes,4.2,164,500,Cafes,Excellent,Mid Range,No,21.44
+Caf-Eleven,No,No,4.0,424,450,Cafes,Good,Mid Range,Yes,24.21
+San Churro Cafe,Yes,No,3.8,918,800,Cafes,Good,Premium,Yes,25.93
+Cafe Vivacity,Yes,No,3.8,90,650,Cafes,Good,Premium,No,17.14
+Catch-up-ino,Yes,No,3.9,133,800,Cafes,Good,Premium,No,19.1
+Kirthi's Biryani,Yes,No,3.8,144,700,Cafes,Good,Premium,No,18.91
+T3H Cafe,No,No,3.9,93,300,Cafes,Good,Mid Range,No,17.72
+360 Atoms Restaurant And Cafe,Yes,No,3.1,13,400,Cafes,Needs Improvement,Mid Range,No,8.18
+The Vintage Cafe,Yes,No,3.0,62,400,Cafes,Needs Improvement,Mid Range,No,12.43
+Woodee Pizza,Yes,No,3.7,180,500,Cafes,Average,Mid Range,No,19.23
+Cafe Coffee Day,No,No,3.6,28,900,Cafes,Average,Premium,No,12.12
+My Tea House,Yes,No,3.6,62,600,Cafes,Average,Mid Range,No,14.92
+Hide Out Cafe,No,No,3.7,31,300,Cafes,Average,Mid Range,No,12.82
+CAFE NOVA,No,No,3.2,11,600,Cafes,Needs Improvement,Mid Range,No,7.95
+Coffee Tindi,Yes,No,3.8,75,200,Cafes,Good,Budget,No,16.46
+Sea Green Cafe,No,No,3.3,4,500,Cafes,Average,Mid Range,No,5.31
+Cuppa,No,No,3.3,23,550,Cafes,Average,Mid Range,No,10.49
+Srinathji's Cafe,No,No,3.8,148,550,Cafes,Good,Mid Range,No,19.01
+Redberrys,Yes,No,4.0,219,600,Cafes,Good,Mid Range,No,21.57
+Foodiction,Yes,No,2.8,506,500,Other,Needs Improvement,Mid Range,Yes,17.44
+Sweet Truth,Yes,No,3.9,35,500,Dining,Good,Mid Range,No,13.98
+Ovenstory Pizza,Yes,No,3.9,172,750,Dining,Good,Premium,No,20.1
+Faasos,Yes,No,4.2,415,500,Other,Excellent,Mid Range,Yes,25.33
+Behrouz Biryani,Yes,No,3.9,230,650,Dining,Good,Premium,No,21.23
+Fast And Fresh,Yes,No,2.8,91,400,Dining,Needs Improvement,Mid Range,No,12.66
+Szechuan Dragon,Yes,No,4.2,1647,600,Dining,Excellent,Mid Range,Yes,31.11
+Empire Restaurant,Yes,No,4.4,4884,750,Other,Excellent,Premium,Yes,37.37
+Maruthi Davangere Benne Dosa,Yes,No,4.0,17,150,Dining,Good,Budget,No,11.56
+Chaatimes,Yes,No,3.8,133,200,Dining,Good,Budget,No,18.61
+Havyaka Mess,No,No,3.9,28,300,Dining,Good,Mid Range,No,13.13
+McDonald's,Yes,No,3.9,286,500,Dining,Good,Mid Range,No,22.07
+Domino's Pizza,Yes,No,3.9,540,800,Dining,Good,Premium,Yes,24.54
+Onesta,Yes,Yes,4.6,2556,600,Other,Excellent,Mid Range,Yes,36.09
+Hotboxit,No,No,3.8,36,400,Dining,Good,Mid Range,No,13.72
+Kitchen Garden,Yes,No,3.6,244,300,Dining,Average,Mid Range,No,19.8
+Recipe,Yes,No,4.0,804,450,Dining,Good,Mid Range,Yes,26.76
+Beijing Bites,Yes,No,3.7,679,850,Dining,Average,Premium,Yes,24.13
+Tasty Bytes,Yes,No,3.1,245,300,Dining,Needs Improvement,Mid Range,No,17.07
+Petoo,No,No,3.7,21,450,Dining,Average,Mid Range,No,11.44
+Shree Cool Point,Yes,No,4.1,28,150,Dining,Good,Budget,No,13.81
+Corner House Ice Cream,No,No,4.3,345,400,Dining,Excellent,Mid Range,Yes,25.14
+Biryanis And More,Yes,No,4.0,618,750,Dining,Good,Premium,Yes,25.71
+Roving Feast,No,No,4.0,1047,450,Dining,Good,Mid Range,Yes,27.82
+FreshMenu,Yes,No,3.9,627,450,Dining,Good,Mid Range,Yes,25.13
+Banashankari Donne Biriyani,Yes,No,3.8,104,300,Dining,Good,Mid Range,No,17.69
+Wamama,Yes,Yes,4.2,354,800,Other,Excellent,Premium,Yes,24.66
+Five Star Chicken,No,No,3.6,55,200,Dining,Average,Budget,No,14.49
+XO Belgian Waffle,Yes,No,3.7,17,400,Dining,Average,Mid Range,No,10.69
+Peppy Peppers,No,No,4.2,244,800,Other,Excellent,Premium,No,23.11
+Goa 0 Km,Yes,Yes,3.6,163,800,Dining,Average,Premium,No,18.36
+Chinese Kitchen,Yes,No,3.8,58,150,Dining,Good,Budget,No,15.49
+Jeet Restaurant,No,Yes,4.0,808,850,Dining,Good,Premium,Yes,26.78
+Cake of the Day,No,No,3.7,78,150,Dining,Average,Budget,No,16.17
+Kabab Magic,Yes,No,4.1,1720,400,Dining,Good,Mid Range,Yes,30.55
+Namma Brahmin's Idli,Yes,No,3.6,34,100,Dining,Average,Budget,No,12.8
+Gustoes Beer House,No,No,4.1,868,700,Dining,Good,Premium,Yes,27.75
+Sugar Rush,No,No,3.8,39,300,Dining,Good,Mid Range,No,14.02
+Burger King,Yes,No,3.2,71,600,Dining,Needs Improvement,Mid Range,No,13.69
+The Good Bowl,Yes,No,3.6,6,500,Dining,Average,Mid Range,No,7.01
+The Biryani Cafe,No,No,4.1,520,300,Dining,Good,Mid Range,Yes,25.65
+Spicy Tandoor,No,No,4.1,0,150,Dining,Good,Budget,No,0.0
+LSD Cafe,No,No,2.9,84,700,Other,Needs Improvement,Premium,No,12.88
+Rolls On Wheels,No,No,3.6,299,300,Dining,Average,Mid Range,No,20.53
+Om Sri Vinayaka Chats,No,No,3.6,0,500,Dining,Average,Mid Range,No,0.0
+Sri Guru Kottureshwara Davangere Benne Dosa,Yes,No,4.1,558,150,Dining,Good,Budget,Yes,25.94
+Devanna Dum Biriyani Centre,Yes,No,3.6,28,300,Dining,Average,Mid Range,No,12.12
+Kolbeh,No,No,3.7,22,500,Dining,Average,Mid Range,No,11.6
+Upahar Sagar,No,No,3.8,39,350,Dining,Good,Mid Range,No,14.02
+Kadalu Sea Food Restaurant,Yes,No,3.8,153,500,Dining,Good,Mid Range,No,19.14
+Frozen Bottle,Yes,No,4.2,146,400,Dining,Excellent,Mid Range,No,20.96
+Parimala Sweets,No,No,3.5,14,200,Dining,Average,Budget,No,9.48
+Vaishali Deluxe,No,No,3.8,42,700,Dining,Good,Premium,No,14.29
+Chill Out,No,No,3.8,0,100,Dining,Good,Budget,No,0.0
+The Big O Bakes,No,No,4.0,66,300,Dining,Good,Mid Range,No,16.82
+Meghana Foods,Yes,No,4.4,4401,600,Dining,Excellent,Mid Range,Yes,36.92
+Krishna Sagar,No,No,3.5,31,200,Dining,Average,Budget,No,12.13
+Dessert Rose,No,No,3.5,7,500,Dining,Average,Mid Range,No,7.28
+Chickpet Donne Biryani House,No,No,3.7,21,250,Dining,Average,Mid Range,No,11.44
+Me And My Cake,No,No,3.7,0,500,Dining,Average,Mid Range,No,0.0
+Sunsadm,No,No,3.7,0,400,Dining,Average,Mid Range,No,0.0
+Annapooraneshwari Mess,No,No,3.7,0,200,Dining,Average,Budget,No,0.0
+Thanco's Natural Ice Creams,No,No,3.2,9,300,Dining,Needs Improvement,Mid Range,No,7.37
+Nandhini Deluxe,No,No,2.6,283,600,Dining,Needs Improvement,Mid Range,No,14.69
+Vi Ra's Bar and Restaurant,No,No,3.3,62,800,Dining,Average,Premium,No,13.67
+Kaggis,No,No,3.8,64,250,Dining,Good,Mid Range,No,15.86
+Ayda Persian Kitchen,No,No,3.7,39,950,Dining,Average,Premium,No,13.65
+Chatar Patar,No,No,3.7,65,300,Dining,Average,Mid Range,No,15.5
+Polar Bear,Yes,No,3.8,71,400,Dining,Good,Mid Range,No,16.25
+Kidambi's Kitchen,No,No,3.5,52,300,Dining,Average,Mid Range,No,13.9
+Mane Thindi,No,No,3.7,130,200,Dining,Average,Budget,No,18.04
+Kotian Karavali Restaurant,No,No,3.5,10,300,Dining,Average,Mid Range,No,8.39
+Floured-Baked With Love,No,No,3.8,45,400,Dining,Good,Mid Range,No,14.55
+CAFE NOVA,No,No,3.2,11,600,Dining,Needs Improvement,Mid Range,No,7.95
+Cakes & Slices,No,No,3.5,13,300,Dining,Average,Mid Range,No,9.24
+Spice 9,No,No,3.4,8,300,Dining,Average,Mid Range,No,7.47
+Coffee Shopee,No,No,3.4,0,250,Dining,Average,Mid Range,No,0.0
+Naveen Kabab & Biriyani Mane,No,No,3.2,9,300,Dining,Needs Improvement,Mid Range,No,7.37
+Katriguppe Donne Biryani,No,No,3.2,4,300,Dining,Needs Improvement,Mid Range,No,5.15
+Hari Super Sandwich,No,No,3.2,0,200,Dining,Needs Improvement,Budget,No,0.0
+Atithi Point Ande Ka Funda,No,No,3.1,29,150,Dining,Needs Improvement,Budget,No,10.54
+Just Bake,No,No,3.4,8,400,Dining,Average,Mid Range,No,7.47
+Dharwad Line Bazaar Mishra Pedha,No,No,3.4,0,150,Dining,Average,Budget,No,0.0
+Cake Bite,No,No,3.4,0,300,Dining,Average,Mid Range,No,0.0
+Aarush's Food Plaza,No,No,3.4,0,200,Dining,Average,Budget,No,0.0
+Wood Stove,No,No,3.4,0,150,Dining,Average,Budget,No,0.0
+Kulfi & More,No,No,3.4,0,150,Dining,Average,Budget,No,0.0
+Kannadigas Karavali,No,No,3.4,0,250,Dining,Average,Mid Range,No,0.0
+K27 - The Pub,No,No,3.1,30,900,Dining,Needs Improvement,Premium,No,10.65
+Bengaluru Coffee House,Yes,No,4.1,201,300,Dining,Good,Mid Range,No,21.76
+New Mangalore Lunch Home,No,No,3.3,7,200,Dining,Average,Budget,No,6.86
+Coffee Bytes,No,No,3.1,6,100,Dining,Needs Improvement,Budget,No,6.03
+Parjanya Chat Zone,No,No,3.3,17,200,Dining,Average,Budget,No,9.54
+Kwality Wall's Swirl's Happiness Station,No,No,2.9,25,200,Dining,Needs Improvement,Budget,No,9.45
+Soms Kitchen & Bakes,No,No,2.9,0,400,Dining,Needs Improvement,Mid Range,No,0.0
+Banashankari Nati Style,No,No,2.9,0,350,Dining,Needs Improvement,Mid Range,No,0.0
+Ruchi Maayaka,No,No,3.3,8,100,Dining,Average,Budget,No,7.25
+Mohitesh Hut Roll,No,No,3.3,0,150,Dining,Average,Budget,No,0.0
+Sri Basaveshwar Jolada Rotti Oota,No,No,3.4,0,150,Dining,Average,Budget,No,0.0
+Roll Magic Fast Food,No,No,3.4,0,200,Dining,Average,Budget,No,0.0
+Foodlieious Multi Cuisine,No,No,3.4,0,100,Dining,Average,Budget,No,0.0
+Thanishka Nati And Karavali Style,No,No,3.1,0,400,Dining,Needs Improvement,Mid Range,No,0.0
+Swathi Cool Point,No,No,4.1,0,200,Dining,Good,Budget,No,0.0
+Kaumudis Juoice,No,No,3.3,0,150,Dining,Average,Budget,No,0.0
+Amma - Manae,No,No,3.1,0,400,Dining,Needs Improvement,Mid Range,No,0.0
+Sri Sai Tiffannies,No,No,3.3,0,150,Dining,Average,Budget,No,0.0
+Hotel Andhra Speices,No,No,2.9,0,250,Dining,Needs Improvement,Mid Range,No,0.0
+Sri Murari Family Restaurant,No,No,2.9,0,250,Dining,Needs Improvement,Mid Range,No,0.0
+Aramane Donne Biriyani,No,No,2.9,0,150,Dining,Needs Improvement,Budget,No,0.0
+Darkolates,No,No,3.3,0,200,Dining,Average,Budget,No,0.0
+Swaada Healthy Kitchen,No,No,3.3,0,350,Dining,Average,Mid Range,No,0.0
+Gawdaru Mane Beriyani,No,No,3.3,0,300,Dining,Average,Mid Range,No,0.0
+Melting Melodies,No,No,3.3,0,100,Dining,Average,Budget,No,0.0
+New Indraprasta,No,No,3.3,0,150,Dining,Average,Budget,No,0.0
+Anna Kuteera,Yes,No,4.0,771,450,Dining,Good,Mid Range,Yes,26.6
+Darbar,No,No,3.0,98,800,Dining,Needs Improvement,Premium,No,13.79
+Vijayalakshmi,Yes,No,3.9,47,200,Dining,Good,Budget,No,15.1

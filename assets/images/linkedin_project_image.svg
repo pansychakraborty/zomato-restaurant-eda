@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="627" viewBox="0 0 1200 627" role="img" aria-label="LinkedIn image for Zomato Restaurant EDA">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#151515"/>
+      <stop offset="0.58" stop-color="#231617"/>
+      <stop offset="1" stop-color="#3a1117"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#e23744"/>
+      <stop offset="1" stop-color="#f5a623"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000000" flood-opacity="0.38"/>
+    </filter>
+    <style>
+      text { font-family: Inter, Segoe UI, Arial, sans-serif; letter-spacing: 0; }
+      .tag { fill: #f5a623; font-size: 26px; font-weight: 850; }
+      .h1 { fill: #ffffff; font-size: 62px; font-weight: 850; }
+      .body { fill: #d7d7d2; font-size: 27px; }
+      .metric { fill: #ffffff; font-size: 42px; font-weight: 850; }
+      .label { fill: #a7a7a2; font-size: 18px; }
+      .dark { fill: #202124; }
+    </style>
+  </defs>
+  <rect width="1200" height="627" fill="url(#bg)"/>
+  <rect width="1200" height="8" fill="#e23744"/>
+  <circle cx="1010" cy="96" r="170" fill="#e23744" opacity="0.13"/>
+  <circle cx="1010" cy="548" r="260" fill="#f5a623" opacity="0.07"/>
+
+  <g transform="translate(72 82)">
+    <text class="tag" x="0" y="0">DATA ANALYST PORTFOLIO PROJECT</text>
+    <text class="h1" x="0" y="84">Zomato Restaurant</text>
+    <text class="h1" x="0" y="154">EDA</text>
+    <text class="body" x="0" y="212">Analysis of 148 restaurant listings</text>
+    <text class="body" x="0" y="252">across ratings, votes, cost, and services</text>
+
+    <g transform="translate(0 320)">
+      <rect x="0" y="0" width="180" height="112" rx="8" fill="#ffffff" opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text class="metric" x="22" y="50">148</text>
+      <text class="label" x="22" y="81">restaurants</text>
+    </g>
+    <g transform="translate(200 320)">
+      <rect x="0" y="0" width="180" height="112" rx="8" fill="#ffffff" opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text class="metric" x="22" y="50">3.63</text>
+      <text class="label" x="22" y="81">avg rating</text>
+    </g>
+    <g transform="translate(400 320)">
+      <rect x="0" y="0" width="180" height="112" rx="8" fill="#ffffff" opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text class="metric" x="22" y="50">90</text>
+      <text class="label" x="22" y="81">offline only</text>
+    </g>
+  </g>
+
+  <g transform="translate(740 122)" filter="url(#shadow)">
+    <rect x="0" y="0" width="360" height="380" rx="8" fill="#f7f7f5"/>
+    <text x="30" y="48" class="dark" font-size="25" font-weight="850">EDA Dashboard</text>
+    <text x="30" y="78" fill="#6b7280" font-size="15">Food-tech analytics snapshot</text>
+    <rect x="42" y="120" width="250" height="24" rx="5" fill="#eeeeea"/>
+    <rect x="42" y="120" width="225" height="24" rx="5" fill="#e23744"/>
+    <text x="42" y="108" class="dark" font-size="15" font-weight="800">Dining</text>
+    <rect x="42" y="182" width="250" height="24" rx="5" fill="#eeeeea"/>
+    <rect x="42" y="182" width="52" height="24" rx="5" fill="#008b8b"/>
+    <text x="42" y="170" class="dark" font-size="15" font-weight="800">Cafes</text>
+    <rect x="42" y="244" width="250" height="24" rx="5" fill="#eeeeea"/>
+    <rect x="42" y="244" width="18" height="24" rx="5" fill="#f5a623"/>
+    <text x="42" y="232" class="dark" font-size="15" font-weight="800">Buffet</text>
+    <path d="M42 334 L84 292 L126 310 L170 266 L214 282 L270 228 L318 248" fill="none" stroke="url(#accent)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="72" y="584" fill="#a7a7a2" font-size="16">Python | EDA | Data Cleaning | Visualization | Business Recommendations</text>
+  <text x="842" y="584" fill="#a7a7a2" font-size="14">Educational project. Not affiliated with Zomato.</text>
+</svg>

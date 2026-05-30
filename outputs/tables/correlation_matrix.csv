@@ -1,0 +1,10 @@
+metric_1,metric_2,correlation
+rate,rate,1.0
+rate,votes,0.49
+rate,cost_for_two,0.275
+votes,rate,0.49
+votes,votes,1.0
+votes,cost_for_two,0.324
+cost_for_two,rate,0.275
+cost_for_two,votes,0.324
+cost_for_two,cost_for_two,1.0

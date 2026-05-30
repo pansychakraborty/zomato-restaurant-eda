@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="390" viewBox="0 0 850 390" role="img" aria-label="Price distribution">
+<style>
+text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#202124;letter-spacing:0}
+.title{font-size:21px;font-weight:800}
+.subtitle{font-size:12px;fill:#6b7280}
+.label{font-size:12px}
+.small{font-size:11px;fill:#6b7280}
+.value{font-size:12px;font-weight:750}
+</style>
+<rect width="850" height="390" fill="#ffffff"/>
+<text x="28" y="32" class="title">Price distribution</text>
+<text x="28" y="53" class="subtitle">Approximate cost for two, grouped into practical price ranges.</text>
+<line x1="82" y1="330.0" x2="802" y2="330.0" stroke="#ececea"/>
+<text x="36" y="334.0" class="small">0</text>
+<line x1="82" y1="282.5" x2="802" y2="282.5" stroke="#ececea"/>
+<text x="36" y="286.5" class="small">9</text>
+<line x1="82" y1="229.7" x2="802" y2="229.7" stroke="#ececea"/>
+<text x="36" y="233.7" class="small">19</text>
+<line x1="82" y1="182.3" x2="802" y2="182.3" stroke="#ececea"/>
+<text x="36" y="186.3" class="small">28</text>
+<line x1="82" y1="129.5" x2="802" y2="129.5" stroke="#ececea"/>
+<text x="36" y="133.5" class="small">38</text>
+<line x1="82" y1="82.0" x2="802" y2="82.0" stroke="#ececea"/>
+<text x="36" y="86.0" class="small">47</text>
+<rect x="82.0" y="129.5" width="132.8" height="200.5" rx="4" fill="#f5a623"/>
+<text x="148.4" y="121.5" class="value" text-anchor="middle">38</text>
+<text x="148.4" y="364" class="small" text-anchor="middle">0-200</text>
+<rect x="228.8" y="82.0" width="132.8" height="248.0" rx="4" fill="#f5a623"/>
+<text x="295.2" y="74.0" class="value" text-anchor="middle">47</text>
+<text x="295.2" y="364" class="small" text-anchor="middle">201-400</text>
+<rect x="375.6" y="140.0" width="132.8" height="190.0" rx="4" fill="#f5a623"/>
+<text x="442.0" y="132.0" class="value" text-anchor="middle">36</text>
+<text x="442.0" y="364" class="small" text-anchor="middle">401-600</text>
+<rect x="522.4" y="213.9" width="132.8" height="116.1" rx="4" fill="#f5a623"/>
+<text x="588.8" y="205.9" class="value" text-anchor="middle">22</text>
+<text x="588.8" y="364" class="small" text-anchor="middle">601-800</text>
+<rect x="669.2" y="303.6" width="132.8" height="26.4" rx="4" fill="#f5a623"/>
+<text x="735.6" y="295.6" class="value" text-anchor="middle">5</text>
+<text x="735.6" y="364" class="small" text-anchor="middle">801-1000</text>
+</svg>
